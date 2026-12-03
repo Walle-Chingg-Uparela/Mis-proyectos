@@ -10,12 +10,10 @@ Este proyecto presenta el desarrollo de un dashboard orientado al análisis y vi
 
 A partir de los datos disponibles se plantearon las siguientes preguntas de análisis:
 
-1. ¿Cuál es el volumen total de soportes durante el periodo de análisis?
-2. ¿Cómo evoluciona el volumen de soportes a través del tiempo?
-3. ¿Cuál es la distribución de los soportes durante la semana?
-4. ¿Cómo se distribuyen los soportes entre los responsables?
-5. ¿Qué productos concentran la mayor cantidad de soportes?
-6. ¿Cómo se distribuyen los soportes según su prioridad?
+1. ¿Cuál es el volumen total de soportes?
+2. ¿Cómo evoluciona el volumen de soportes en el año?
+3. ¿quien tiene mayor carga en la actualidad?
+4. ¿Qué productos concentran la mayor cantidad de soportes?
 
 ## Fuente y estructura de datos
 
@@ -149,6 +147,11 @@ También se incorporó una opción para restablecer los filtros aplicados.
 - Microsoft Power BI
 - DAX
 
+## Hallazgos 
+- Para el periodo que se maneja desde noviembre de 2025 a mayo de 2026  se atendieron 263 casos de soporte en el periodo, con un promedio mensual de 38 casos y diario de 3 casos
+- A lo largo del periodo, en noviembre del 2025 el estudio muesta una demanda baja , tomando un ascenso desde frebrero y con un pico maximo en marzo del 2026, luego presentando una recaida en abril y cerrando el estudio de datos en mayo con un nivel bajo de casos atendidos , lo que sugiere una estacionalidad entre lanzamientos, campañas y proyectos de los clientes.
+- Frente a la distribución de soportes atendidos por ingeniero , los datos indican que el ingeniero A tuvo una sobresaliente participación en la atención a los casos de soporte técnico , lo cual indica una posible sobrecarga en la asignación de requerimientos.
+- Adicionalmente se observa que la mayor parte de los soportes en el periodo estudiado se centro en soportes relacionados a variadores de frecuencia, seguido de pantallas HMI  y por ultimo PLC's.
 ## Escalabilidad del proyecto a corto y mediano plazo 
 
 ### en el corto plazo
